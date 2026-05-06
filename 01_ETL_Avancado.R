@@ -28,3 +28,5 @@ ranking_pratos <- df_mes_limpo |>
 
 # Mostrando resultado no console
 ranking_pratos
+
+write.csv(df_mes_limpo, "vendas_mes_limpo.csv", row.names = FALSE)
